@@ -33,7 +33,7 @@ Hold your hand up to the webcam so the red dot tracks the center of your palm. M
 
 ### Inputs & Outputs
 * **Video Input:** Live webcam stream (`cv2.VideoCapture(0)`), resized to `640×480` and horizontally mirrored.
-* **Tracking Input:** Single-hand palm center `(x, y)` calculated as the mean of 6 MediaPipe landmarks (`[0, 1, 5, 9, 13, 17]` — wrist and finger bases).
+* **Tracking Input:** Single-hand palm center `(x, y)` calculated as the mean of 6 MediaPipe landmarks (`[0, 1, 5, 9, 13, 17]` -- wrist and finger bases).
 * **Visual Output:** Real-time `640×480` display window featuring a 2×2 quadrant crosshair grid, corner labels, a red palm-center tracking dot, and live brightness/saturation status text.
 * **Keyboard Control:** Press `q` to cleanly terminate the webcam feed and close the window.
 
@@ -51,9 +51,9 @@ Hold your hand up to the webcam so the red dot tracks the center of your palm. M
 * **Missing Asset Fallback:** If `screaming bird.jpg` is missing from the project directory, the app falls back to a solid gray `640×480` frame without crashing.
 
 ### File Architecture
-* `all_together.py` — Main entry point and real-time OpenCV display loop.
-* `config.py` — Global constants (resolution, step sizes, parameter limits, landmark IDs, file paths).
-* `hand_tracking.py` — MediaPipe `HandLandmarker` wrapper and palm-center coordinate calculation.
-* `controls.py` — Quadrant detection, state updates, min/max clamping, and max-out condition checks.
-* `effects.py` — Pixel-level brightness (`int16` overflow-safe) and HSV saturation filters.
-* `drawing.py` — HUD overlay rendering (center crosshairs, quadrant labels, and live status readout).
+* `all_together.py` -- Main entry point and real-time OpenCV display loop.
+* `config.py` -- Global constants (resolution, step sizes, parameter limits, landmark IDs, file paths).
+* `hand_tracking.py` -- MediaPipe `HandLandmarker` wrapper and palm-center coordinate calculation.
+* `controls.py` -- Quadrant detection, state updates, min/max clamping, and max-out condition checks.
+* `effects.py` -- Pixel-level brightness (`int16` overflow-safe) and HSV saturation filters.
+* `drawing.py` -- HUD overlay rendering (center crosshairs, quadrant labels, and live status readout).

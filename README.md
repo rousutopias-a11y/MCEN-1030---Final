@@ -15,7 +15,7 @@ Keep all `.py` files and `screaming bird.jpg` in the main project folder. (`hand
 
 ## How to Run & Use
 
-Start the program by running:
+Start the program by only running:
 ```bash
 python all_together.py
 ```
